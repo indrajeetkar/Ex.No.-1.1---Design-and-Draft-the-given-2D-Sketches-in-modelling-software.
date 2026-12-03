@@ -1,4 +1,4 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+<img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/95f1fb04-ebb6-4a66-91d0-8214ff1f4dec" /><img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/4710a877-5288-4cbe-ba5b-74b50bdda32f" /># Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
 
@@ -12,36 +12,22 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
-
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
-
+1. Opened Autodesk Fusion 360, clicked Create Sketch, and selected the Right Plane to start the drawing.
+2. Draw the main concentric circles at the center (66 mm and 40 mm) along with the outer  circles (32 mm,20 mm,20 mm ,14 mm, and 20 mm 10 mm) at their given distances.
+3. Connect the outer circles to the main center circle using tangent circles (128 mm, 40 mm, and 20 mm) and used the trim tool to remove the excess area.
+4. Use the Mirror tool along the vertical center axis to duplicate the drawing symmetrically onto the other side.
+5. Sketch a 12 mm circle along the inner 40 mm circle, trim the unwanted portion, and use the Circular Pattern tool around the center to form the star-shaped image.
+6. Click Finish Sketch and use the extrude tool to convert the 2D drawing into a 3D.
+7. Switch to the drawing workspace, placed the top, front, and isometric views on the sheet, add the dimensions, and save the final output.
 
 ## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/97c2cd50-ad55-4411-9eb0-f43e26676334" />
+<img width="1920" height="1080" alt="Screenshot (66)" src="https://github.com/user-attachments/assets/d2d36164-f1ee-4194-bc47-1ae6737de143" />
 
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/5f887f19-2b8c-4e2b-b0c8-f3a72df8a999" />
+<img width="955" height="661" alt="Screenshot 2026-12-03 225340" src="https://github.com/user-attachments/assets/e93610da-3b35-4980-b274-d0e9424fbd7b" />
+
 
 
 ## RESULT
