@@ -1,5 +1,3 @@
-<img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/95f1fb04-ebb6-4a66-91d0-8214ff1f4dec" /><img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/4710a877-5288-4cbe-ba5b-74b50bdda32f" /># Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
-
 ## AIM
 
 To sketch the given drawing with dimensions using fusion 360 tool.
